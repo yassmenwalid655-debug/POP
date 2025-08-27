@@ -1,0 +1,44 @@
+body{
+    background-image: url("images\ \(4\).jpg  ");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+}
+
+
+
+
+#rr{
+    display: grid;
+    justify-content: center;
+}
+.dd{
+    outline: hidden;
+    background-color: rgb(51, 0, 255);
+    border-radius: 30px;
+    height: 25px;
+    border: #270897;
+    color: rgb(0, 123, 255);
+    
+
+}
+.dy{
+       outline: hidden;
+    background-color: rgb(106, 0, 255);
+    border-radius: 30px;
+    height: 25px;
+    border: rgb(3, 0, 154); 
+    
+
+}
+
+#oo{
+    color: rgb(4, 0, 255);
+}
+
+
+.dy:hover{
+    background-color: rgb(162, 139, 255);
+    color: rgb(4, 0, 255);
+}
